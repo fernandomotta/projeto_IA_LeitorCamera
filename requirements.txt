@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+azure-ai-vision-imageanalysis
+azure-core
+Pillow
+
+pillow
+requests
+azure-cognitiveservices-vision-computervision
